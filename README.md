@@ -10,6 +10,7 @@ YouTube「AI動画ラボ」の動画で紹介した仕組みを、だれでも�
 | [cinematic-lighting](#光のプロンプト50種cinematic-lighting) | 画像・動画の光だけを変えてシネマティックに（光50種） |
 | [cinematic-color-grades](#カラーグレーディング62種cinematic-color-grades) | 画像・動画に映画の色を LUT でかける（62種・LUT つき） |
 | [cinematic-shot-director](#ショット構図カメラワークの提案cinematic-shot-director) | やりたいことと気持ちを答えるだけで、ショット・構図・カメラワークを2案とプロンプトで提案（構図26・ショット28・カメラワーク40） |
+| [ai-short-drama-kit](#ai-短編ドラマキットai-short-drama-kit) | AI で1〜3分の短編ドラマを作る一式（あらすじ・キャラ・場所・カメラ・ボードと動画プロンプト・仕上げ） |
 
 ---
 
@@ -170,3 +171,36 @@ MIT
 git clone https://github.com/shionabe/siioko.git
 cp -r siioko/cinematic-shot-director ~/.claude/skills/
 ```
+
+---
+
+# AI 短編ドラマ・キット（ai-short-drama-kit）
+
+AI の画像・動画ツールで、**1〜3分の短編ドラマ**を作るためのスキルです。
+あらすじの壁打ちから、キャラクターシート・場所の画像・カメラ・制作ボードと動画プロンプト・仕上げまで、6つの章で一緒に進めます。
+
+| 章 | できること |
+|---|---|
+| 01 あらすじ | あらすじの壁打ち（型・採点・案を2〜3）、1話の組み立て、台本、コンマ秒の表 |
+| 02 キャラクター | キャラクターシート（16:9・灰色・3パネル）の作り方とテンプレート |
+| 03 場所 | 場所の画像（ロケーションシート）。光と色をここで決める |
+| 04 カメラ | カメラ・光・演技・つなぎを、コードで選ぶ辞書 |
+| 05 ボード | 制作ボード・配置図・感情設計・生成前の点検表・動画プロンプトの書き方 |
+| 06 仕上げ | つなぎ・グレイン・アップスケール・書き出し・字幕 |
+
+作り方の解説記事（Higgsfield ブログ）でも、このキットを使っています。
+
+## 入れ方
+
+**claude.ai（ブラウザ・アプリ）**
+1. [ai-short-drama-kit.skill をダウンロード](https://github.com/shionabe/siioko/raw/master/ai-short-drama-kit.skill)
+2. claude.ai の「設定 → Skills → 追加 → Skills をアップロード」で、保存したファイルを選ぶ
+
+**Claude Code**
+```
+git clone https://github.com/shionabe/siioko.git
+cp -r siioko/ai-short-drama-kit ~/.claude/skills/
+```
+
+## 使い方
+Claude に「短編ドラマを作りたい」「あらすじを一緒に考えて」と話しかけるだけ。途中の章から始めてもかまいません。
